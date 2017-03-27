@@ -1,9 +1,9 @@
 #### Prerequisite
-Before you start, please read [Prerequisite](https://github.com/johnenrickplenos/central711/wiki/Prerequisite) to lessen the brain damage
+Before you start, please read [Prerequisite](https://github.com/johnenrickplenos/artteestic/wiki/Prerequisite) to lessen the brain damage
 
 # Getting Started
 ### Definition of terms
-Project Folder - refers to the project folder where the source code is placed. _e.g central711_  
+Project Folder - refers to the project folder where the source code is placed. _e.g artteestic_  
 
 ## Application Development Requirement
 1. MySQL + Phpmyadmin, it doesnt have to be xampp
@@ -31,12 +31,12 @@ Fork the project instead of cloning in order to make a _pull request_. Then foll
 3. Visit `localhost:8080`, if you see the log in page ang no error in console, your done
 
 ## Start Coding
-Before you start coding be sure to understand the [Conceptual Framework](https://github.com/johnenrickplenos/central711/wiki/Conceptual-Framework)  
-After you understand the concept, orient yourself with the [File Structure](https://github.com/johnenrickplenos/central711/wiki/File-Structure)  
+Before you start coding be sure to understand the [Conceptual Framework](https://github.com/johnenrickplenos/artteestic/wiki/Conceptual-Framework)  
+After you understand the concept, orient yourself with the [File Structure](https://github.com/johnenrickplenos/artteestic/wiki/File-Structure)  
 Lastly order coffee or frappe
 
 ## Getting into Action
 ### Creating an API
-To start creating an API refer to [API Development](https://github.com/johnenrickplenos/central711/wiki/API-Development)
+To start creating an API refer to [API Development](https://github.com/johnenrickplenos/artteestic/wiki/API-Development)
 ### Front End Development
-To start developing in front end refer to [Front End Development](https://github.com/johnenrickplenos/central711/wiki/FrontEnd-Development)
+To start developing in front end refer to [Front End Development](https://github.com/johnenrickplenos/artteestic/wiki/FrontEnd-Development)

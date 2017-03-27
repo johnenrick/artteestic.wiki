@@ -1,5 +1,5 @@
 # Front End Development
-_**Note**: Refer to [File Structure](https://github.com/johnenrickplenos/central711/wiki/File-Structure) to know where to place the files_
+_**Note**: Refer to [File Structure](https://github.com/johnenrickplenos/artteestic/wiki/File-Structure) to know where to place the files_
 ## Modules, Components, and Helpers
 
 ```
