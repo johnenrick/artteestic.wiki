@@ -26,16 +26,16 @@ $this->defaultValue = [
 ];
 ```
 #### Adding Foreign Table
-To add a foreign table, set the value of `$this->requiredChildren` in _construct_
+To add a foreign table, set the value of `$this->requiredForeignTable` in _construct_
 ```php
-$this->requiredChildren = [
+$this->requiredForeignTable = [
   "sample_children_table"
 ];
 ```
 #### Make Foreign Table Editable
-By default, modifying foreign tables is not allowed. To bypass this, just set the value of `$this->editableChildren` in _construct_
+By default, modifying foreign tables is not allowed. To bypass this, just set the value of `$this->editableForeignTable` in _construct_
 ```php
-$this->editableChildren = [
+$this->editableForeignTable = [
   "sample_children_table"
 ];
 ```

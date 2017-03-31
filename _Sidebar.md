@@ -1,11 +1,11 @@
-**[Prerequisite](https://github.com/johnenrickplenos/artteestic/wiki/Prerequisite)**  
+**[Prerequisite](https://github.com/johnenrick/artteestic/wiki/Prerequisite)**  
 
-**[Getting Started](https://github.com/johnenrickplenos/artteestic/wiki/Getting-Started)**  
+**[Getting Started](https://github.com/johnenrick/artteestic/wiki/Getting-Started)**  
 
-**[Conceptual Framework](https://github.com/johnenrickplenos/artteestic/wiki/Conceptual-Framework)**  
+**[Conceptual Framework](https://github.com/johnenrick/artteestic/wiki/Conceptual-Framework)**  
 
-**[File Structure](https://github.com/johnenrickplenos/artteestic/wiki/File-Structure)**  
+**[File Structure](https://github.com/johnenrick/artteestic/wiki/File-Structure)**  
 
 **Development**  
-* **[API Development](https://github.com/johnenrickplenos/artteestic/wiki/API-Development)**
-* **[Components](https://github.com/johnenrickplenos/artteestic/wiki/Components)**
+* **[API Development](https://github.com/johnenrick/artteestic/wiki/API-Development)**
+* **[Components](https://github.com/johnenrick/artteestic/wiki/Components)**
